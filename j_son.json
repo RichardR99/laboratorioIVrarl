@@ -1,0 +1,18 @@
+[
+  {
+    "nombre": "Juan Pérez",
+    "edad": 25,
+    "sueldo": 600,
+    "sueldo_neto": 540,
+    "status": true,
+    "mensaje": "Felicidades Juan Pérez, su perfil es apto..."
+  },
+  {
+    "nombre": "Ana López",
+    "edad": 17,
+    "sueldo": 500,
+    "sueldo_neto": 450,
+    "status": false,
+    "mensaje": "Solicitud rechazada..."
+  }
+]
